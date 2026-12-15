@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-class Main {
+class Q2 {
 
     static class Node {
         int data;
